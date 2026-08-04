@@ -497,19 +497,19 @@ font-size:15px;
 }
 
 .bootstrap {
-    width: 98%
+    width: 95%
 }
 
 .js {
-    width: 90%
+    width: 60%
 }
 
 .asp {
-    width: 88%
+    width: 75%
 }
 
 .php {
-    width: 85%
+    width: 50%
 }
 
 .sql {
@@ -517,7 +517,15 @@ font-size:15px;
 }
 
 .figma {
-    width: 90%
+    width: 60%
+}
+
+.photoshop {
+    width: 95%
+}
+
+.sass {
+    width: 95%
 }
 
 .counter-section {

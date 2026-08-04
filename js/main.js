@@ -4,15 +4,17 @@ new Typed('#typing', {
 
     strings: [
 
-        'Senior Web Developer',
+        'Senior Frontend Developer',
 
-        'HTML5 CSS3, Bootstrap5 Expert',
+        'HTML5 CSS3, Sass, Bootstrap5',
+
+        'JavaScript, React',
 
         'Photoshop Expert',
 
         'UI/UX Designer',
 
-        'Figma, Canva Expert',
+        'Figma, Canva',
 
     ],
 
